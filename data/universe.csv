@@ -4,520 +4,520 @@ QQQ,Invesco QQQ (Nasdaq-100),ETF
 IWM,iShares Russell 2000 ETF,ETF
 DIA,SPDR Dow Jones ETF,ETF
 AAPL,Apple Inc.,Information Technology
-NVDA,Nvidia Corp,Information Technology
 MSFT,Microsoft Corp,Information Technology
+NVDA,Nvidia Corp,Information Technology
 AMZN,Amazon.Com Inc,Consumer Discretionary
+AVGO,Broadcom Inc. Common Stock,Information Technology
+META,"Meta Platforms, Inc. Class A Common Stock",Communication Services
 GOOGL,Alphabet Inc. Class A Common Stock,Communication Services
 GOOG,Alphabet Inc. Class C Capital Stock,Communication Services
 TSLA,"Tesla, Inc. Common Stock",Consumer Discretionary
-META,"Meta Platforms, Inc. Class A Common Stock",Communication Services
-AVGO,Broadcom Inc. Common Stock,Information Technology
-LLY,Eli Lilly & Co.,Health Care
 BRK-B,BERKSHIRE HATHAWAY Class B,Financials
+LLY,Eli Lilly & Co.,Health Care
 WMT,Walmart Inc. Common Stock,Consumer Staples
 JPM,JPMorgan Chase & Co.,Financials
-MU,"Micron Technology, Inc.",Information Technology
 V,VISA Inc.,Financials
 AMD,Advanced Micro Devices,Information Technology
+MU,"Micron Technology, Inc.",Information Technology
 XOM,ExxonMobil Holdings Corporation,Energy
 JNJ,Johnson & Johnson,Health Care
 MA,Mastercard Incorporated,Financials
+CSCO,"Cisco Systems, Inc. Common Stock (DE)",Information Technology
 ABBV,ABBVIE INC.,Health Care
-COST,Costco Wholesale Corp,Consumer Staples
 PLTR,Palantir Technologies Inc. Class A Common Stock,Information Technology
+COST,Costco Wholesale Corp,Consumer Staples
+PANW,"Palo Alto Networks, Inc. Common Stock",Information Technology
 CVX,Chevron Corporation,Energy
 KO,Coca-Cola Company,Consumer Staples
 PG,Procter & Gamble Company,Consumer Staples
-CSCO,"Cisco Systems, Inc. Common Stock (DE)",Information Technology
-HD,"Home Depot, Inc.",Consumer Discretionary
-MRK,"Merck & Co., Inc.",Health Care
 GE,GE Aerospace,Industrials
-BAC,Bank of America Corporation,Financials
 ORCL,Oracle Corp,Information Technology
-PANW,"Palo Alto Networks, Inc. Common Stock",Information Technology
-INTC,Intel Corp,Information Technology
+MRK,"Merck & Co., Inc.",Health Care
+BAC,Bank of America Corporation,Financials
+HD,"Home Depot, Inc.",Consumer Discretionary
 UNH,UNITEDHEALTH GROUP INCORPORATED (Delaware),Health Care
+INTC,Intel Corp,Information Technology
+ANET,Arista Networks,Information Technology
 PM,Philip Morris International Inc.,Consumer Staples
-MS,Morgan Stanley,Financials
 RTX,RTX Corporation,Industrials
-CAT,Caterpillar Inc.,Industrials
-AMAT,Applied Materials Inc,Information Technology
-TXN,Texas Instruments Incorporated,Information Technology
-AMGN,Amgen Inc,Health Care
+CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",Information Technology
 TMO,"Thermo Fisher Scientific, Inc.",Health Care
+IBM,International Business Machines Corporation,Information Technology
+CAT,Caterpillar Inc.,Industrials
+TXN,Texas Instruments Incorporated,Information Technology
 NFLX,NetFlix Inc,Communication Services
-LRCX,Lam Research Corp,Information Technology
+MS,Morgan Stanley,Financials
+AMGN,Amgen Inc,Health Care
 WFC,Wells Fargo & Co.,Financials
 GS,Goldman Sachs Group Inc.,Financials
-ANET,Arista Networks,Information Technology
 LIN,Linde plc Ordinary Share,Materials
-IBM,International Business Machines Corporation,Information Technology
-CRWD,"CrowdStrike Holdings, Inc. Class A Common Stock",Information Technology
 DIS,The Walt Disney Company,Communication Services
-GILD,Gilead Sciences Inc,Health Care
+AMAT,Applied Materials Inc,Information Technology
 DELL,Dell Technologies Inc.,Information Technology
-AXP,American Express Company,Financials
+LRCX,Lam Research Corp,Information Technology
+VZ,Verizon Communications,Communication Services
 GEV,GE Vernova Inc.,Industrials
+MCD,McDonald's Corporation,Consumer Discretionary
+GILD,Gilead Sciences Inc,Health Care
+AXP,American Express Company,Financials
+ABT,Abbott Laboratories,Health Care
+PEP,"PepsiCo, Inc.",Consumer Staples
+WELL,Welltower Inc.,Real Estate
 APH,Amphenol Corporation,Information Technology
 C,Citigroup Inc.,Financials
-VZ,Verizon Communications,Communication Services
-PEP,"PepsiCo, Inc.",Consumer Staples
-MCD,McDonald's Corporation,Consumer Discretionary
-KLAC,KLA Corporation Common Stock,Information Technology
-ABT,Abbott Laboratories,Health Care
 TMUS,"T-Mobile US, Inc.",Communication Services
-BLK,"Blackrock, Inc.",Financials
+KLAC,KLA Corporation Common Stock,Information Technology
 NEE,"NextEra Energy, Inc.",Utilities
 UNP,Union Pacific Corp.,Industrials
+BLK,"Blackrock, Inc.",Financials
 QCOM,Qualcomm Inc,Information Technology
-WELL,Welltower Inc.,Real Estate
-DE,Deere & Company,Industrials
 ADI,"Analog Devices, Inc.",Information Technology
-COP,ConocoPhillips,Energy
-SCHW,The Charles Schwab Corporation,Financials
-PFE,Pfizer Inc.,Health Care
-CRM,"Salesforce, Inc.",Information Technology
 DHR,Danaher Corporation,Health Care
+DE,Deere & Company,Industrials
+COP,ConocoPhillips,Energy
 T,AT&T Inc.,Communication Services
-TJX,"TJX Companies, Inc. (The)",Consumer Discretionary
-ISRG,Intuitive Surgical Inc.,Health Care
-CB,Chubb Limited,Financials
 APP,Applovin Corporation Class A Common Stock,Communication Services
-LMT,Lockheed Martin Corp.,Industrials
-BA,Boeing Company,Industrials
-ACN,Accenture PLC,Information Technology
-UBER,"Uber Technologies, Inc.",Industrials
-LOW,Lowe's Companies Inc.,Consumer Discretionary
-ETN,"Eaton Corporation, plc Ordinary Shares",Industrials
-SPGI,S&P Global Inc.,Financials
-VRTX,Vertex Pharmaceuticals Inc,Health Care
-PGR,Progressive Corporation,Financials
-STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),Information Technology
-MRVL,"Marvell Technology, Inc. Common Stock",Information Technology
-BMY,Bristol-Myers Squibb Co.,Health Care
-MO,"Altria Group, Inc.",Consumer Staples
-ADP,Automatic Data Processing,Industrials
-SBUX,Starbucks Corp,Consumer Discretionary
-PLD,"PROLOGIS, INC.",Real Estate
-MCK,McKesson Corporation,Health Care
-WDC,Western Digital Corp.,Information Technology
-PH,Parker-Hannifin Corporation,Industrials
-SYK,Stryker Corporation,Health Care
-MDT,Medtronic plc,Health Care
-CME,CME Group Inc.,Financials
-BKNG,Booking Holdings Inc. Common Stock,Consumer Discretionary
-NEM,Newmont Corporation,Materials
-COF,Capital One Financial,Financials
-MAR,Marriott International Class A Common Stock,Consumer Discretionary
-SO,The Southern Company,Utilities
-ABNB,"Airbnb, Inc. Class A Common Stock",Consumer Discretionary
+SCHW,The Charles Schwab Corporation,Financials
 FTNT,"Fortinet, Inc.",Information Technology
-CVS,CVS HEALTH CORPORATION,Health Care
-MPC,MARATHON PETROLEUM CORPORATION,Energy
-REGN,Regeneron Pharmaceuticals Inc,Health Care
-DUK,Duke Energy Corporation,Utilities
-MRSH,Marsh,Financials
-EQIX,"Equinix, Inc. Common Stock REIT",Real Estate
-BNY,Bank of New York Mellon Corporation,
-SNDK,Sandisk Corporation Common Stock,Information Technology
-GD,General Dynamics Corporation,Industrials
-ICE,Intercontinental Exchange  Inc.,Financials
-PSX,PHILLIPS 66,Energy
-VLO,Valero Energy Corporation,Energy
-MMM,3M Company,Industrials
-UPS,"United Parcel Service, Inc. Class B",Industrials
-GLW,Corning Incorporated,Information Technology
+TJX,"TJX Companies, Inc. (The)",Consumer Discretionary
+PFE,Pfizer Inc.,Health Care
+ISRG,Intuitive Surgical Inc.,Health Care
+LMT,Lockheed Martin Corp.,Industrials
+MRVL,"Marvell Technology, Inc. Common Stock",Information Technology
+CB,Chubb Limited,Financials
+ACN,Accenture PLC,Information Technology
+STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),Information Technology
+SPGI,S&P Global Inc.,Financials
+PGR,Progressive Corporation,Financials
+VRTX,Vertex Pharmaceuticals Inc,Health Care
+WDC,Western Digital Corp.,Information Technology
+MO,"Altria Group, Inc.",Consumer Staples
+MCK,McKesson Corporation,Health Care
+ETN,"Eaton Corporation, plc Ordinary Shares",Industrials
+BA,Boeing Company,Industrials
+ADP,Automatic Data Processing,Industrials
+PLD,"PROLOGIS, INC.",Real Estate
+CRM,"Salesforce, Inc.",Information Technology
+SBUX,Starbucks Corp,Consumer Discretionary
+LOW,Lowe's Companies Inc.,Consumer Discretionary
+UBER,"Uber Technologies, Inc.",Industrials
+PH,Parker-Hannifin Corporation,Industrials
+CME,CME Group Inc.,Financials
+MDT,Medtronic plc,Health Care
+BMY,Bristol-Myers Squibb Co.,Health Care
+SYK,Stryker Corporation,Health Care
+NEM,Newmont Corporation,Materials
+BKNG,Booking Holdings Inc. Common Stock,Consumer Discretionary
+SO,The Southern Company,Utilities
 HCA,"HCA Healthcare, Inc.",Health Care
-WM,"Waste Management, Inc.",Industrials
+REGN,Regeneron Pharmaceuticals Inc,Health Care
+VLO,Valero Energy Corporation,Energy
+ABNB,"Airbnb, Inc. Class A Common Stock",Consumer Discretionary
+EQIX,"Equinix, Inc. Common Stock REIT",Real Estate
+MPC,MARATHON PETROLEUM CORPORATION,Energy
 MRNA,"Moderna, Inc. Common Stock",Health Care
-BX,Blackstone Inc.,Financials
+MAR,Marriott International Class A Common Stock,Consumer Discretionary
+GD,General Dynamics Corporation,Industrials
+CVS,CVS HEALTH CORPORATION,Health Care
+PSX,PHILLIPS 66,Energy
+MRSH,Marsh,Financials
+ICE,Intercontinental Exchange  Inc.,Financials
+COF,Capital One Financial,Financials
 PWR,"Quanta Services, Inc.",Industrials
-CSX,CSX Corporation,Industrials
-NOW,"SERVICENOW, INC.",Information Technology
-EMR,Emerson Electric Co.,Industrials
-WAT,Waters Corp,Health Care
-USB,U.S. Bancorp,Financials
+DUK,Duke Energy Corporation,Utilities
+UPS,"United Parcel Service, Inc. Class B",Industrials
 CMCSA,Comcast Corp,Communication Services
-MSI,"Motorola Solutions, Inc. New",Information Technology
-TT,Trane Technologies plc,Industrials
+MMM,3M Company,Industrials
+WM,"Waste Management, Inc.",Industrials
+SNDK,Sandisk Corporation Common Stock,Information Technology
 HWM,Howmet Aerospace Inc.,Industrials
-CTAS,Cintas Corp,Industrials
-WMB,Williams Companies Inc.,Energy
-RCL,Royal Caribbean Group,Consumer Discretionary
 CEG,Constellation Energy Corporation Common Stock,Utilities
-ADBE,Adobe Inc.,Information Technology
-PNC,PNC Financial Services Group,Financials
+MSI,"Motorola Solutions, Inc. New",Information Technology
+BNY,Bank of New York Mellon Corporation,
+WMB,Williams Companies Inc.,Energy
+AMT,American Tower Corporation,Real Estate
+CSX,CSX Corporation,Industrials
+CTAS,Cintas Corp,Industrials
+GLW,Corning Incorporated,Information Technology
+BX,Blackstone Inc.,Financials
+EMR,Emerson Electric Co.,Industrials
+MNST,Monster Beverage Corporation,Consumer Staples
+NOW,"SERVICENOW, INC.",Information Technology
+ELV,"Elevance Health, Inc.",Health Care
 ECL,"Ecolab, Inc.",Materials
+JCI,Johnson Controls International plc,Industrials
+NOC,Northrop Grumman Corp.,Industrials
+TT,Trane Technologies plc,Industrials
+MCO,Moody's Corporation,Financials
+FCX,Freeport-McMoran Inc.,Materials
+USB,U.S. Bancorp,Financials
 SHW,The Sherwin-Williams Company,Materials
 KKR,KKR & Co. Inc.,Financials
-ITW,Illinois Tool Works Inc.,Industrials
 MDLZ,"Mondelez International, Inc. Class A",Consumer Staples
-JCI,Johnson Controls International plc,Industrials
-AMT,American Tower Corporation,Real Estate
-CDNS,Cadence Design Systems,Information Technology
-MCO,Moody's Corporation,Financials
-MNST,Monster Beverage Corporation,Consumer Staples
-HLT,Hilton Worldwide Holdings Inc. Common Stock,Consumer Discretionary
-SNPS,Synopsys Inc,Information Technology
+RCL,Royal Caribbean Group,Consumer Discretionary
+PNC,PNC Financial Services Group,Financials
+ADBE,Adobe Inc.,Information Technology
 TRV,"The Travelers Companies, Inc.",Financials
-ELV,"Elevance Health, Inc.",Health Care
+HLT,Hilton Worldwide Holdings Inc. Common Stock,Consumer Discretionary
+ITW,Illinois Tool Works Inc.,Industrials
 EOG,"EOG Resources, Inc.",Energy
-NOC,Northrop Grumman Corp.,Industrials
+SNPS,Synopsys Inc,Information Technology
+GM,General Motors Company Common Stock,Consumer Discretionary
 RSG,Republic Services Inc.,Industrials
+DASH,"DoorDash, Inc. Class A Common Stock",Consumer Discretionary
 CL,Colgate-Palmolive Company,Consumer Staples
+KMI,"Kinder Morgan, Inc.",Energy
+NSC,Norfolk Southern Corp.,Industrials
+CDNS,Cadence Design Systems,Information Technology
+AJG,Arthur J. Gallagher & Co.,Financials
+DDOG,"Datadog, Inc. Class A Common Stock",Information Technology
+INTU,Intuit Inc,Information Technology
+FDX,FedEx Corporation,Industrials
+HON,"Honeywell International, Inc.",Industrials
+ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary
 TGT,Target Corporation,Consumer Staples
 SPG,"Simon Property Group, Inc.",Real Estate
-NSC,Norfolk Southern Corp.,Industrials
-FDX,FedEx Corporation,Industrials
-VRT,Vertiv Holdings Co Class A Common Stock,Industrials
-FCX,Freeport-McMoran Inc.,Materials
-ORLY,"O'Reilly Automotive, Inc.",Consumer Discretionary
-HON,"Honeywell International, Inc.",Industrials
-AJG,Arthur J. Gallagher & Co.,Financials
-SLB,SLB Limited,Energy
-DASH,"DoorDash, Inc. Class A Common Stock",Consumer Discretionary
-KMI,"Kinder Morgan, Inc.",Energy
-APO,"Apollo Global Management, Inc.",Financials
-INTU,Intuit Inc,Information Technology
-GM,General Motors Company Common Stock,Consumer Discretionary
-AON,Aon plc Class A,Financials
-APD,"Air Products & Chemicals, Inc.",Materials
 CI,The Cigna Group,Health Care
-AEP,"American Electric Power Company, Inc.",Utilities
-URI,"United Rentals, Inc.",Industrials
-ROST,Ross Stores Inc,Consumer Discretionary
-MPWR,"Monolithic Power Systems, Inc.",Information Technology
-GWW,"W.W. Grainger, Inc.",Industrials
-NXPI,NXP Semiconductors N.V.,Information Technology
-KMB,Kimberly-Clark Corp.,Consumer Staples
 COR,"Cencora, Inc.",Health Care
-HOOD,"Robinhood Markets, Inc. Class A Common Stock",Financials
-DDOG,"Datadog, Inc. Class A Common Stock",Information Technology
 TDG,TransDigm Group Incorporated,Industrials
-ALL,The Allstate Corporation,Financials
-BSX,Boston Scientific Corp.,Health Care
+AON,Aon plc Class A,Financials
+SLB,SLB Limited,Energy
+VRT,Vertiv Holdings Co Class A Common Stock,Industrials
+URI,"United Rentals, Inc.",Industrials
+MPWR,"Monolithic Power Systems, Inc.",Information Technology
+AEP,"American Electric Power Company, Inc.",Utilities
 TRGP,Targa Resources Corp.,Energy
-CRH,CRH Public Limited Company,Materials
-DLR,"Digital Realty Trust, Inc.",Real Estate
-MET,"MetLife, Inc.",Financials
-PSA,Public Storage,Real Estate
-TEL,TE Connectivity plc,Information Technology
-BE,Bloom Energy Corporation,
+APO,"Apollo Global Management, Inc.",Financials
+BSX,Boston Scientific Corp.,Health Care
+NXPI,NXP Semiconductors N.V.,Information Technology
+GWW,"W.W. Grainger, Inc.",Industrials
 CAH,"Cardinal Health, Inc.",Health Care
-CMI,Cummins Inc.,Industrials
-NDAQ,"Nasdaq, Inc. Common Stock",Financials
-AFL,Aflac Inc.,Financials
-FAST,Fastenal Co,Industrials
-D,"Dominion Energy, Inc Common Stock",Utilities
-NUE,Nucor Corporation,Materials
-EW,Edwards Lifesciences Corp,Health Care
+ALL,The Allstate Corporation,Financials
+APD,"Air Products & Chemicals, Inc.",Materials
 HPE,Hewlett Packard Enterprise Company,Information Technology
-BDX,"Becton, Dickinson and Co.",Health Care
-PCAR,Paccar Inc,Industrials
+LNG,Cheniere Energy Inc,
+NDAQ,"Nasdaq, Inc. Common Stock",Financials
+DLR,"Digital Realty Trust, Inc.",Real Estate
+HOOD,"Robinhood Markets, Inc. Class A Common Stock",Financials
+ROST,Ross Stores Inc,Consumer Discretionary
+NUE,Nucor Corporation,Materials
+KMB,Kimberly-Clark Corp.,Consumer Staples
+BE,Bloom Energy Corporation,
+CMI,Cummins Inc.,Industrials
+TEL,TE Connectivity plc,Information Technology
+EW,Edwards Lifesciences Corp,Health Care
+PSA,Public Storage,Real Estate
 OKE,"Oneok, Inc.",Energy
-OXY,Occidental Petroleum Corporation,Energy
+FAST,Fastenal Co,Industrials
+MET,"MetLife, Inc.",Financials
+D,"Dominion Energy, Inc Common Stock",Utilities
+AFL,Aflac Inc.,Financials
+BDX,"Becton, Dickinson and Co.",Health Care
+IDXX,Idexx Laboratories Inc,Health Care
+CRH,CRH Public Limited Company,Materials
+CVNA,Carvana Co.,Consumer Discretionary
+PCAR,Paccar Inc,Industrials
 GRMN,Garmin Ltd,Consumer Discretionary
-TFC,Truist Financial Corporation,Financials
+LITE,Lumentum Holdings Inc. Common Stock,Information Technology
 O,Realty Income Corporation,Real Estate
 AME,"Ametek, Inc.",Industrials
-IDXX,Idexx Laboratories Inc,Health Care
 DAL,"Delta Air Lines, Inc.",Industrials
+OXY,Occidental Petroleum Corporation,Energy
 HONA,Honeywell Aerospace Inc. Common Stock,
-CVNA,Carvana Co.,Consumer Discretionary
-NKE,"Nike, Inc.",Consumer Discretionary
-SRE,Sempra,Utilities
-FANG,"Diamondback Energy, Inc.",Energy
-XEL,"Xcel Energy, Inc.",Utilities
-ETR,Entergy Corporation,Utilities
-AZO,"AutoZone, Inc.",Consumer Discretionary
-ADSK,Autodesk Inc,Information Technology
-DVN,Devon Energy Corporation,Energy
+HUM,Humana Inc.,Health Care
 A,Agilent Technologies Inc.,Health Care
 VMRK,Vivmark Residential,
-KEYS,"Keysight Technologies, Inc.",Information Technology
-WAB,Wabtec Inc.,Industrials
 LHX,"L3Harris Technologies, Inc.",Industrials
-PYPL,"PayPal Holdings, Inc. Common Stock",Financials
+XEL,"Xcel Energy, Inc.",Utilities
+DVN,Devon Energy Corporation,Energy
+KEYS,"Keysight Technologies, Inc.",Information Technology
+SRE,Sempra,Utilities
+TFC,Truist Financial Corporation,Financials
+ETR,Entergy Corporation,Utilities
+F,Ford Motor Company,Consumer Discretionary
+FANG,"Diamondback Energy, Inc.",Energy
+NKE,"Nike, Inc.",Consumer Discretionary
+AZO,"AutoZone, Inc.",Consumer Discretionary
+BKR,Baker Hughes Company,Energy
+WAB,Wabtec Inc.,Industrials
+VTR,"Ventas, Inc.",Real Estate
 COHR,Coherent Corp.,Information Technology
 KDP,Keurig Dr Pepper Inc.,Consumer Staples
-BKR,Baker Hughes Company,Energy
-F,Ford Motor Company,Consumer Discretionary
-FERG,Ferguson Enterprises Inc.,
+VST,Vistra Corp.,Utilities
+WAT,Waters Corp,Health Care
 CMG,"Chipotle Mexican Grill, Inc.",Consumer Discretionary
-HUM,Humana Inc.,Health Care
-LITE,Lumentum Holdings Inc. Common Stock,Information Technology
-ROP,"Roper Technologies, Inc. Common Stock",Information Technology
-EBAY,eBay Inc,Consumer Discretionary
-XYZ,"Block, Inc.",Financials
-EXC,Exelon Corporation,Utilities
-VTR,"Ventas, Inc.",Real Estate
 MSCI,"MSCI, Inc.",Financials
-FITB,Fifth Third Bancorp,Financials
-VYLR,Vylor Inc.,
-TTWO,Take-Two Interactive Software Inc,Communication Services
-STT,State Street Corporation,Financials
-ROK,"Rockwell Automation, Inc.",Industrials
+P,"Everpure, Inc.",
+FERG,Ferguson Enterprises Inc.,
+VEEV,Veeva Systems Inc.,
+ADSK,Autodesk Inc,Information Technology
+PYPL,"PayPal Holdings, Inc. Common Stock",Financials
+IQV,IQVIA Holdings Inc.,Health Care
+ROP,"Roper Technologies, Inc. Common Stock",Information Technology
+BIIB,Biogen Inc. Common Stock,Health Care
+EXC,Exelon Corporation,Utilities
 LYV,Live Nation Entertainment Inc.,Communication Services
 YUM,"Yum! Brands, Inc.",Consumer Discretionary
-AMP,"Ameriprise Financial, Inc.",Financials
-CARR,Carrier Global Corporation,Industrials
-ED,"Consolidated Edison, Inc.",Utilities
-VST,Vistra Corp.,Utilities
-VEEV,Veeva Systems Inc.,
-IQV,IQVIA Holdings Inc.,Health Care
-EL,The Estee Lauder Companies Inc. Class A,Consumer Staples
-AIG,"American International Group, Inc.",Financials
-FIX,"Comfort Systems USA, Inc.",Industrials
-PRU,"Prudential Financial, Inc.",Financials
-WDAY,"Workday, Inc. Class A Common Stock",Information Technology
-PAYX,Paychex Inc,Industrials
-CIEN,Ciena Corporation,Information Technology
-CCL,Carnival Corporation Ltd.,Consumer Discretionary
-SYY,Sysco Corporation,Consumer Staples
-DHI,D.R. Horton Inc.,Consumer Discretionary
-KR,The Kroger Co.,Consumer Staples
-CBRE,"CBRE GROUP, INC.",Real Estate
-MLM,Martin Marietta Materials,Materials
-WEC,"WEC Energy Group, Inc.",Utilities
-BIIB,Biogen Inc. Common Stock,Health Care
-GEHC,GE HealthCare Technologies Inc. Common Stock,Health Care
-CBOE,"Cboe Global Markets, Inc.",Financials
-ODFL,Old Dominion Freight Line,Industrials
-PEG,Public Service Enterprise Group Incorporated,Utilities
-TER,"Teradyne, Inc. Common Stock",Information Technology
-VMC,Vulcan Materials Company(Holding Company),Materials
-HIG,"The Hartford Insurance Group, Inc.",Financials
-HSY,The Hershey Company,Consumer Staples
-P,"Everpure, Inc.",
-CCI,Crown Castle Inc.,Real Estate
-UAL,"United Airlines Holdings, Inc. Common Stock",Industrials
-ACGL,Arch Capital Group Ltd,Financials
-IBKR,"Interactive Brokers Group, Inc. Class A Common Stock",Financials
-MCHP,Microchip Technology Inc,Information Technology
-NTAP,"NetApp, Inc",Information Technology
-IR,Ingersoll Rand Inc. Common Stock,Industrials
-MTD,Mettler-Toledo International,Health Care
-SKYD,Skydance Corporation,
-RMD,ResMed Inc.,Health Care
-EQT,EQT CORP,Energy
-EXR,"Extra Space Storage, Inc.",Real Estate
 OKTA,"Okta, Inc. Class A Common Stock",
-STLD,Steel Dynamics Inc,Materials
+VYLR,Vylor Inc.,
+XYZ,"Block, Inc.",Financials
+ED,"Consolidated Edison, Inc.",Utilities
+ROK,"Rockwell Automation, Inc.",Industrials
+EBAY,eBay Inc,Consumer Discretionary
+STT,State Street Corporation,Financials
+FITB,Fifth Third Bancorp,Financials
+AMP,"Ameriprise Financial, Inc.",Financials
+RKT,"Rocket Companies, Inc.",
+PAYX,Paychex Inc,Industrials
+SKYD,Skydance Corporation,
+FIX,"Comfort Systems USA, Inc.",Industrials
+CBOE,"Cboe Global Markets, Inc.",Financials
+AIG,"American International Group, Inc.",Financials
+WDAY,"Workday, Inc. Class A Common Stock",Information Technology
+KR,The Kroger Co.,Consumer Staples
+NTAP,"NetApp, Inc",Information Technology
+MLM,Martin Marietta Materials,Materials
+CBRE,"CBRE GROUP, INC.",Real Estate
+CCL,Carnival Corporation Ltd.,Consumer Discretionary
+CARR,Carrier Global Corporation,Industrials
+TTWO,Take-Two Interactive Software Inc,Communication Services
+SYY,Sysco Holdings Corporation,Consumer Staples
+WEC,"WEC Energy Group, Inc.",Utilities
+PRU,"Prudential Financial, Inc.",Financials
+CCI,Crown Castle Inc.,Real Estate
+PEG,Public Service Enterprise Group Incorporated,Utilities
+EL,The Estee Lauder Companies Inc. Class A,Consumer Staples
+CIEN,Ciena Corporation,Information Technology
+VMC,Vulcan Materials Company(Holding Company),Materials
+GEHC,GE HealthCare Technologies Inc. Common Stock,Health Care
+HSY,The Hershey Company,Consumer Staples
+MCHP,Microchip Technology Inc,Information Technology
+ILMN,Illumina Inc,
+IBKR,"Interactive Brokers Group, Inc. Class A Common Stock",Financials
+ODFL,Old Dominion Freight Line,Industrials
+AXON,"Axon Enterprise, Inc. Common Stock",Industrials
+HIG,"The Hartford Insurance Group, Inc.",Financials
+UAL,"United Airlines Holdings, Inc. Common Stock",Industrials
+SN,"SharkNinja, Inc.",
+TER,"Teradyne, Inc. Common Stock",Information Technology
+ACGL,Arch Capital Group Ltd,Financials
+IRM,Iron Mountain Inc.,Real Estate
+DHI,D.R. Horton Inc.,Consumer Discretionary
+RMD,ResMed Inc.,Health Care
 ZTS,ZOETIS INC.,Health Care
-ADM,Archer Daniels Midland Company,Consumer Staples
+MTD,Mettler-Toledo International,Health Care
 WTW,Willis Towers Watson Public Limited Company Ordinary Shares,Financials
+EXR,"Extra Space Storage, Inc.",Real Estate
 PCG,PG&E Corporation,Utilities
 CNC,Centene Corporation,Health Care
-DXCM,"DexCom, Inc.",Health Care
-IRM,Iron Mountain Inc.,Real Estate
-AEE,Ameren Corporation,Utilities
-ILMN,Illumina Inc,
-FISV,"Fiserv, Inc. Common Stock",Financials
-RJF,"Raymond James Financial, Inc.",Financials
-ARES,Ares Management Corporation Class A Common Stock,Financials
-NTRS,Northern Trust Corp,Financials
-LH,Labcorp Holdings Inc.,Health Care
-TDY,Teledyne Technologies Incorporated,Information Technology
-MTB,M&T Bank Corp.,Financials
-AWK,"American Water Works Company, Inc",Utilities
 FLEX,Flex Ltd. Ordinary Shares,
-DG,Dollar General Corp.,Consumer Staples
-OTIS,Otis Worldwide Corporation,Industrials
-ATO,Atmos Energy Corporation,Utilities
-HBAN,Huntington Bancshares Inc,Financials
-EXPE,"Expedia Group, Inc. Common Stock",Consumer Discretionary
+STLD,Steel Dynamics Inc,Materials
+IR,Ingersoll Rand Inc. Common Stock,Industrials
 VRSN,VeriSign Inc,Information Technology
-KHC,The Kraft Heinz Company,Consumer Staples
-TWLO,Twilio Inc.,
-EME,"EMCOR Group, Inc.",Industrials
+ROIV,Roivant Sciences Ltd. Common Shares,
+LH,Labcorp Holdings Inc.,Health Care
+DG,Dollar General Corp.,Consumer Staples
+DXCM,"DexCom, Inc.",Health Care
+AWK,"American Water Works Company, Inc",Utilities
 DGX,Quest Diagnostics Inc.,Health Care
-VLTO,Veralto Corporation,Industrials
-CINF,Cincinnati Financial Corp,Financials
-WRB,W.R. Berkley Corporation,Financials
-CPAY,"Corpay, Inc.",Financials
-DTE,DTE Energy Company,Utilities
-AXON,"Axon Enterprise, Inc. Common Stock",Industrials
-COIN,"Coinbase Global, Inc. Class A Common Stock",Financials
+TDY,Teledyne Technologies Incorporated,Information Technology
+ADM,Archer Daniels Midland Company,Consumer Staples
+AEE,Ameren Corporation,Utilities
 CPRT,Copart Inc,Industrials
-DOV,Dover Corporation,Industrials
-CTSH,Cognizant Technology Solutions,Information Technology
-ULTA,"Ulta Beauty, Inc. Common Stock",Consumer Discretionary
-DRI,"Darden Restaurants, Inc.",Consumer Discretionary
-ON,ON Semiconductor Corp,Information Technology
+CPAY,"Corpay, Inc.",Financials
+JBL,Jabil Inc.,Information Technology
+EME,"EMCOR Group, Inc.",Industrials
+EQT,EQT CORP,Energy
+ECHO,EchoStar Corporation,
+ARES,Ares Management Corporation Class A Common Stock,Financials
+RJF,"Raymond James Financial, Inc.",Financials
+KHC,The Kraft Heinz Company,Consumer Staples
+CASY,Casey's General Stores Inc,
 HPQ,HP Inc.,Information Technology
-PPG,"PPG Industries, Inc.",Materials
+VLTO,Veralto Corporation,Industrials
+DTE,DTE Energy Company,Utilities
+ATO,Atmos Energy Corporation,Utilities
+NTRS,Northern Trust Corp,Financials
+WRB,W.R. Berkley Corporation,Financials
+DRI,"Darden Restaurants, Inc.",Consumer Discretionary
+CTSH,Cognizant Technology Solutions,Information Technology
+CINF,Cincinnati Financial Corp,Financials
+DLTR,Dollar Tree Inc.,Consumer Staples
+VRSK,"Verisk Analytics, Inc. Common Stock",Industrials
+MTB,M&T Bank Corp.,Financials
+TWLO,Twilio Inc.,
+EXPE,"Expedia Group, Inc. Common Stock",Consumer Discretionary
+HBAN,Huntington Bancshares Inc,Financials
+FFIV,"F5, Inc. Common Stock",Information Technology
 FE,FirstEnergy Corp.,Utilities
+EXPD,"Expeditors International of Washington, Inc.",Industrials
+CNP,"CenterPoint Energy, Inc.",Utilities
+WST,"West Pharmaceutical Services, Inc.",Health Care
+OTIS,Otis Worldwide Corporation,Industrials
+TPR,"Tapestry, Inc. Common Stock",Consumer Discretionary
+ES,Eversource Energy,Utilities
 HAL,Halliburton Company,Energy
 VICI,VICI Properties Inc. Common Stock,Real Estate
-CNP,"CenterPoint Energy, Inc.",Utilities
-ES,Eversource Energy,Utilities
-ECHO,EchoStar Corporation,
-DLTR,Dollar Tree Inc.,Consumer Staples
-PPL,PPL Corporation,Utilities
+FISV,"Fiserv, Inc. Common Stock",Financials
+ON,ON Semiconductor Corp,Information Technology
+DOV,Dover Corporation,Industrials
 CHD,"Church & Dwight Co., Inc.",Consumer Staples
-JBL,Jabil Inc.,Information Technology
-TPR,"Tapestry, Inc. Common Stock",Consumer Discretionary
-EXPD,"Expeditors International of Washington, Inc.",Industrials
-CFG,"Citizens Financial Group, Inc.",Financials
-VRSK,"Verisk Analytics, Inc. Common Stock",Industrials
-WST,"West Pharmaceutical Services, Inc.",Health Care
-CASY,Casey's General Stores Inc,
-BRO,"Brown & Brown, Inc.",Financials
-GPN,"Global Payments, Inc.",Financials
-OMC,Omnicom Group Inc.,Communication Services
-STE,STERIS plc,Health Care
-INCY,Incyte Genomics Inc,Health Care
-Q,"Qnity Electronics, Inc.",Information Technology
-STZ,"Constellation Brands, Inc.",Consumer Staples
-RL,Ralph Lauren Corporation,Consumer Discretionary
+PPG,"PPG Industries, Inc.",Materials
+COIN,"Coinbase Global, Inc. Class A Common Stock",Financials
 EIX,Edison International,Utilities
-LVS,Las Vegas Sands Corp.,Consumer Discretionary
-WSM,"Williams-Sonoma, Inc.",Consumer Discretionary
-PHM,"Pultegroup, Inc.",Consumer Discretionary
-HUBB,Hubbell Incorporated,Industrials
-PFG,"Principal Financial Group, Inc.",Financials
-RF,Regions Financial Corp.,Financials
-LUV,Southwest Airlines Co.,Industrials
-XYL,Xylem Inc,Industrials
-TROW,T Rowe Price Group Inc,Financials
-JBHT,JB Hunt Transport Services Inc,Industrials
-VTRS,Viatris Inc. Common Stock,Health Care
-L,Loews Corporation,Financials
-PKG,Packaging Corp of America,Materials
-SW,Smurfit Westrock plc,Materials
-BBY,"Best Buy Company, Inc.",Consumer Discretionary
+PPL,PPL Corporation,Utilities
+OMC,Omnicom Group Inc.,Communication Services
+ULTA,"Ulta Beauty, Inc. Common Stock",Consumer Discretionary
+BRO,"Brown & Brown, Inc.",Financials
+STE,STERIS plc,Health Care
 CDW,CDW Corporation,Information Technology
-NI,NiSource Inc.,Utilities
-TSN,"Tyson Foods, Inc.",Consumer Staples
-DOW,Dow Inc.,Materials
-PTC,"PTC, INC",Information Technology
-KEY,KeyCorp,Financials
-IFF,International Flavors & Fragrances Inc.,Materials
-EFX,"Equifax, Incorporated",Industrials
-CMS,CMS Energy Corporation,Utilities
-DD,"DuPont de Nemours, Inc. Common Stock",Industrials
-SYF,SYNCHRONY FINANCIAL,Financials
-AMCR,Amcor plc Ordinary Shares,Materials
-NRG,"NRG Energy, Inc.",Utilities
+INCY,Incyte Genomics Inc,Health Care
+CFG,"Citizens Financial Group, Inc.",Financials
+GPN,"Global Payments, Inc.",Financials
+HUBB,Hubbell Incorporated,Industrials
+LVS,Las Vegas Sands Corp.,Consumer Discretionary
 BR,Broadridge Financial Solutions Inc,Industrials
-EVRG,"Evergy, Inc.",Utilities
-EXE,Expand Energy Corporation Common Stock,Energy
-FTV,Fortive Corporation,Industrials
-TSCO,Tractor Supply Co,Consumer Discretionary
-ZBH,"Zimmer Biomet Holdings, Inc.",Health Care
-FDXF,"FedEx Freight Holding Company, Inc.",
-SWKS,Skyworks Solutions Inc,Information Technology
-TPL,Texas Pacific Land Corporation,Energy
-LEN,Lennar Corporation Class A,Consumer Discretionary
-FFIV,"F5, Inc. Common Stock",Information Technology
-J,Jacobs Solutions Inc.,Industrials
-LNT,Alliant Energy Corporation Common Stock,Utilities
-RDDT,"Reddit, Inc.",
-NDSN,Nordson Corp,Industrials
-LYB,LyondellBasell Industries N.V. Class A,Materials
-SNA,Snap-on Incorporated,Industrials
-FOXA,Fox Corporation Class A Common Stock,Communication Services
-SBAC,SBA Communications Corp,Real Estate
-ROL,"Rollins, Inc.",Industrials
+TSN,"Tyson Foods, Inc.",Consumer Staples
+Q,"Qnity Electronics, Inc.",Information Technology
+NRG,"NRG Energy, Inc.",Utilities
+XYL,Xylem Inc,Industrials
+VTRS,Viatris Inc. Common Stock,Health Care
+CMS,CMS Energy Corporation,Utilities
+RL,Ralph Lauren Corporation,Consumer Discretionary
+STZ,"Constellation Brands, Inc.",Consumer Staples
+PTC,"PTC, INC",Information Technology
+L,Loews Corporation,Financials
+JBHT,JB Hunt Transport Services Inc,Industrials
+PFG,"Principal Financial Group, Inc.",Financials
+LUV,Southwest Airlines Co.,Industrials
 GEN,Gen Digital Inc. Common Stock,Information Technology
+NI,NiSource Inc.,Utilities
+RF,Regions Financial Corp.,Financials
+CHTR,Charter Comm Inc Del CL A New,Communication Services
+RDDT,"Reddit, Inc.",
+PKG,Packaging Corp of America,Materials
+PHM,"Pultegroup, Inc.",Consumer Discretionary
+FOXA,Fox Corporation Class A Common Stock,Communication Services
+DD,"DuPont de Nemours, Inc. Common Stock",Industrials
+EFX,"Equifax, Incorporated",Industrials
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary
+SW,Smurfit Westrock plc,Materials
+TROW,T Rowe Price Group Inc,Financials
+ZBH,"Zimmer Biomet Holdings, Inc.",Health Care
+BBY,"Best Buy Company, Inc.",Consumer Discretionary
 FOX,Fox Corporation Class B Common Stock,Communication Services
-GIS,"General Mills, Inc.",Consumer Staples
-BEN,"Franklin Templeton, Inc.",Financials
-CF,"CF Industries Holding, Inc.",Materials
+EVRG,"Evergy, Inc.",Utilities
+IFF,International Flavors & Fragrances Inc.,Materials
+SYF,SYNCHRONY FINANCIAL,Financials
+SBAC,SBA Communications Corp,Real Estate
+DOW,Dow Inc.,Materials
+EXE,Expand Energy Corporation Common Stock,Energy
+TPL,Texas Pacific Land Corporation,Energy
+FTV,Fortive Corporation,Industrials
+KEY,KeyCorp,Financials
+AMCR,Amcor plc Ordinary Shares,Materials
+ROL,"Rollins, Inc.",Industrials
+TSCO,Tractor Supply Co,Consumer Discretionary
+LNT,Alliant Energy Corporation Common Stock,Utilities
+SWKS,Skyworks Solutions Inc,Information Technology
+FDXF,"FedEx Freight Holding Company, Inc.",
+SNA,Snap-on Incorporated,Industrials
+AKAM,Akamai Technologies Inc,Information Technology
+NDSN,Nordson Corp,Industrials
 BG,Bunge Global SA,Consumer Staples
 ESS,"Essex Property Trust, Inc",Real Estate
-IEX,IDEX Corporation,Industrials
-HST,"Host Hotels & Resorts, Inc.",Real Estate
-BALL,Ball Corporation,Materials
-IP,International Paper Co.,Materials
 RVTY,"Revvity, Inc.",Health Care
 CHRW,"C.H. Robinson Worldwide, Inc.",Industrials
-CHTR,Charter Comm Inc Del CL A New,Communication Services
-KIM,Kimco Realty Corp.,Real Estate
-SWK,"Stanley Black & Decker, Inc.",Industrials
-FSLR,"First Solar, Inc.",Information Technology
-GPC,Genuine Parts Company,Consumer Discretionary
-TYL,"Tyler Technologies, Inc.",Information Technology
-MAS,Masco Corporation,Industrials
 CRL,"Charles River Laboratories International, Inc.",Health Care
-SMCI,"Super Micro Computer, Inc. Common Stock",Information Technology
-APA,APA Corporation Common Stock,Energy
-INVH,Invitation Homes Inc. Common Stock,Real Estate
-ALLE,Allegion Public Limited Company,Industrials
 LDOS,"Leidos Holdings, Inc.",Industrials
+SMCI,"Super Micro Computer, Inc. Common Stock",Information Technology
+BALL,Ball Corporation,Materials
+IEX,IDEX Corporation,Industrials
+J,Jacobs Solutions Inc.,Industrials
+TYL,"Tyler Technologies, Inc.",Information Technology
+KIM,Kimco Realty Corp.,Real Estate
+GIS,"General Mills, Inc.",Consumer Staples
+CF,"CF Industries Holding, Inc.",Materials
+HST,"Host Hotels & Resorts, Inc.",Real Estate
+GPC,Genuine Parts Company,Consumer Discretionary
+TKO,"TKO Group Holdings, Inc.",Communication Services
+FSLR,"First Solar, Inc.",Information Technology
+INVH,Invitation Homes Inc. Common Stock,Real Estate
+BEN,"Franklin Templeton, Inc.",Financials
+IP,International Paper Co.,Materials
+LYB,LyondellBasell Industries N.V. Class A,Materials
+ZBRA,Zebra Technologies Corporation,Information Technology
+ALLE,Allegion Public Limited Company,Industrials
+SOLV,Solventum Corporation,Health Care
 EG,"Everest Group, Ltd.",Financials
 AIZ,"Assurant, Inc.",Financials
 HAS,"Hasbro, Inc.",Consumer Discretionary
-ZBRA,Zebra Technologies Corporation,Information Technology
-NVR,"NVR, Inc.",Consumer Discretionary
-WY,Weyerhaeuser Company,Real Estate
-FICO,Fair Isaac Corporation,Information Technology
-TKO,"TKO Group Holdings, Inc.",Communication Services
-SOLV,Solventum Corporation,Health Care
-ERIE,Erie Indemnity Co,Financials
-TXT,"Textron, Inc.",Industrials
-AVY,Avery Dennison Corp.,Materials
+SWK,"Stanley Black & Decker, Inc.",Industrials
+LEN,Lennar Corporation Class A,Consumer Discretionary
+MAS,Masco Corporation,Industrials
+APA,APA Corporation Common Stock,Energy
+GNRC,GENERAC HOLDINGS INC,Industrials
 DOC,"Healthpeak Properties, Inc.",Real Estate
 SJM,The J.M. Smucker Company,Consumer Staples
-FIS,"Fidelity National Information Services, Inc.",Financials
-AKAM,Akamai Technologies Inc,Information Technology
-REG,Regency Centers Corporation,Real Estate
 MAA,"Mid-America Apartment Communities, Inc.",Real Estate
+TXT,"Textron, Inc.",Industrials
+WY,Weyerhaeuser Company,Real Estate
 BAX,Baxter International Inc.,Health Care
-GNRC,GENERAC HOLDINGS INC,Industrials
-BF-B,Brown-Forman Corporation Class B,Consumer Staples
-CLX,Clorox Company,Consumer Staples
-MKC,"McCormick & Company, Incorporated Non-VTG CS",Consumer Staples
-IVZ,Invesco LTD,Financials
-CSGP,CoStar Group Inc,Real Estate
+REG,Regency Centers Corporation,Real Estate
+ERIE,Erie Indemnity Co,Financials
 TRMB,Trimble Inc. Common Stock,Information Technology
-PNW,Pinnacle West Capital Corporation,Utilities
-HRL,Hormel Foods Corporation,Consumer Staples
-JKHY,Henry (Jack) & Associates,Financials
+AVY,Avery Dennison Corp.,Materials
 GDDY,GoDaddy Inc,Information Technology
-LULU,lululemon athletica inc.,Consumer Discretionary
+FICO,Fair Isaac Corporation,Information Technology
 HII,"Huntington Ingalls Industries, Inc.",Industrials
+MKC,"McCormick & Company, Incorporated Non-VTG CS",Consumer Staples
 DPZ,Domino's Pizza Inc.,Consumer Discretionary
-LII,Lennox International Inc.,Industrials
+CSGP,CoStar Group Inc,Real Estate
+BF-B,Brown-Forman Corporation Class B,Consumer Staples
+FIS,"Fidelity National Information Services, Inc.",Financials
+NVR,"NVR, Inc.",Consumer Discretionary
+CLX,Clorox Company,Consumer Staples
+IVZ,Invesco LTD,Financials
+PNW,Pinnacle West Capital Corporation,Utilities
 UDR,"UDR, Inc.",Real Estate
-TECH,Bio-Techne Corp.,Health Care
-GL,Globe Life Inc.,Financials
+LII,Lennox International Inc.,Industrials
+UHS,"Universal Health Services, Inc. Class B",Health Care
 IT,"Gartner, Inc.",Information Technology
-ALGN,Align Technology Inc,Health Care
-PNR,Pentair plc,Industrials
 FDS,Factset Research Systems,Financials
 COO,"The Cooper Companies, Inc. Common Stock",Health Care
-DECK,Deckers Outdoor Corp,Consumer Discretionary
-AES,AES Corporation,Utilities
-UHS,"Universal Health Services, Inc. Class B",Health Care
-BXP,"BXP, Inc.",Real Estate
+JKHY,Henry (Jack) & Associates,Financials
+LULU,lululemon athletica inc.,Consumer Discretionary
+GL,Globe Life Inc.,Financials
+HRL,Hormel Foods Corporation,Consumer Staples
+PNR,Pentair plc,Industrials
 DVA,DaVita Inc.,Health Care
+ALGN,Align Technology Inc,Health Care
 CPT,Camden Property Trust,Real Estate
-ALB,Albemarle Corporation,Materials
-FRT,Federal Realty Investment Trust,Real Estate
+BXP,"BXP, Inc.",Real Estate
+DECK,Deckers Outdoor Corp,Consumer Discretionary
 PODD,Insulet Corporation,Health Care
-HSIC,Henry Schein Inc,Health Care
+ALB,Albemarle Corporation,Materials
 NWSA,News Corporation Class A Common Stock,Communication Services
-AOS,A.O. Smith Corporation,Industrials
-NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,Consumer Discretionary
-MGM,MGM RESORTS INTERNATIONAL,Consumer Discretionary
+FRT,Federal Realty Investment Trust,Real Estate
+HSIC,Henry Schein Inc,Health Care
 WYNN,Wynn Resorts Ltd,Consumer Discretionary
+AOS,A.O. Smith Corporation,Industrials
+MGM,MGM RESORTS INTERNATIONAL,Consumer Discretionary
+NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,Consumer Discretionary
 APTV,Aptiv PLC,Consumer Discretionary
-ARE,"Alexandria Real Estate Equities, Inc.",Real Estate
-MOS,The Mosaic Company,Materials
 NWS,News Corporation Class B Common Stock,Communication Services
 SPCX,Space Exploration Technologies Corp. Class A Common Stock,
+ANT,"Anthropic, PBC Class A Common Stock",
 ASML,ASML Holding NV,
-ARM,Arm Holdings plc American Depositary Shares,
 SHOP,Shopify Inc. Class A subordinate voting shares,
+ARM,Arm Holdings plc American Depositary Shares,
 PDD,PDD Holdings Inc. American Depositary Shares,
 MELI,"Mercado Libre, Inc",
 CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,
 TRI,Thomson Reuters Corporation Common Shares,
 FER,Ferrovial N.V. Ordinary Shares,
+MDLN,Medline Inc. Class A common stock,
 RKLB,Rocket Lab Corporation Common Stock,
-MSTR,Strategy Inc Common Stock Class A,
 ALAB,"Astera Labs, Inc. Common Stock",
+MSTR,Strategy Inc Common Stock Class A,
 NBIS,Nebius Group N.V. Class A Ordinary Shares,
-CRWV,"CoreWeave, Inc. Class A Common Stock",
-ALNY,"Alnylam Pharmaceuticals, Inc.",
